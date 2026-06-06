@@ -1,0 +1,18 @@
+# Virtual Environment
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# FAISS files
+faiss_index/
+
+# Streamlit
+.streamlit/
+
+# VS Code
+.vscode/
+
+# Environment variables
+.env
