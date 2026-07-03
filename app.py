@@ -26,7 +26,7 @@ def load_components():
 
     llm = ChatOllama(
         model="tinyllama",
-        temperature=0
+        temperature=0.5
     )
 
     return retriever, llm
